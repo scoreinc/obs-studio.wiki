@@ -1,0 +1,1 @@
+for the greater good- a short term investment for a long term goal-ask for credit to create opportunity in life
